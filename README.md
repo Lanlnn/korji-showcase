@@ -4,11 +4,11 @@
 
 <p align="center">
   <strong>拍下日常，把它贴进手账。</strong><br>
-  <sub>照片变成贴纸，贴进当天，收藏起来下次再用，也能做成一张分享卡。</sub>
+  <sub>从拍照做贴纸、收藏复用，到生成分享卡。</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Lanlnn/korji-showcase/raw/refs/heads/main/media/korji-demo.mp4"><strong>下载演示（46 秒）</strong></a>
+  <a href="https://github.com/Lanlnn/korji-showcase/raw/refs/heads/main/media/korji-demo.mp4"><strong>下载演示</strong></a>
   · <a href="docs/design.md">设计理念</a>
   · <a href="docs/requirements.md">功能需求</a>
   · <a href="docs/roadmap.md">迭代与验证</a>
@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="66%" valign="middle">
-      <h3>拍一张，把照片做成贴纸</h3>
+      <h3>拍照，把主体变成贴纸</h3>
       <p>拍照或从相册导入，KORJI 把主体从背景中抠出来，放进带白边的贴纸预览。你可以确认识别结果，补上标题、备注和时间，再选一本手账保存。</p>
       <p>照片识别遇到问题时，可以重试，也可以直接保存为普通生活记录。原图仍可从详情回看。</p>
     </td>
@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td width="66%" valign="middle">
-      <h3>贴进今天，常用的收起来</h3>
+      <h3>贴进今天，下次再用</h3>
       <p>咖啡、散步和随手拍的小物件可以留在同一页。按日期回看，用饮水、摄入或活动消耗等纸卡看有用的数据。</p>
       <p>又喝了同一款咖啡？从手账底部打开收藏，挑选原来的贴纸。每次贴入都生成一条独立的记录，可以单独编辑。</p>
     </td>
@@ -39,9 +39,9 @@
   </tr>
   <tr>
     <td width="66%" valign="middle">
-      <h3>选几条，排成一张分享卡</h3>
+      <h3>选几条，做成分享卡</h3>
       <p>从手账中选取想分享的记录，调整排版、文字和背景，再预览成品。确认后可以保存为图片，也可以用系统分享发给朋友。</p>
-      <p>演示视频走了一遍从收藏复用、多选，到编辑预览、保存图片和系统分享的流程。</p>
+      <p>46 秒演示串起了收藏复用、多选、编辑预览、保存图片和系统分享。</p>
     </td>
     <td width="34%" align="center" valign="middle">
       <a href="media/share.png"><img src="media/share.png" width="184" alt="分享卡预览。底部提供排版、文字、背景编辑，以及保存图片和系统分享。"></a>
