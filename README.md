@@ -9,10 +9,18 @@
 
 <p align="center">
   <a href="https://github.com/Lanlnn/korji-showcase/raw/refs/heads/main/media/korji-demo.mp4"><strong>下载演示</strong></a>
+  · <a href="docs/product-case.md"><strong>产品案例</strong></a>
   · <a href="docs/design.md">设计理念</a>
   · <a href="docs/requirements.md">功能需求</a>
-  · <a href="docs/roadmap.md">迭代与验证</a>
 </p>
+
+## 从用户需求到实现
+
+这份案例从「想随手记下、事后找得到、下次能复用」三个目标出发，用 16 张图串起用户旅程、优先级、流程与时序。正文逐项说明实现选择、失败后的退路，以及哪些结果已经在体验版中验收。
+
+[![用户需求地图：五种日常记录场景和 KORJI 的设计响应](media/product/01-needs.png)](docs/product-case.md)
+
+[阅读完整产品案例与 16 张图解](docs/product-case.md)
 
 ## 一枚贴纸，三种用法
 
@@ -20,7 +28,7 @@
   <tr>
     <td width="66%" valign="middle">
       <h3>拍照，把主体变成贴纸</h3>
-      <p>拍照或从相册导入，KORJI 把主体从背景中抠出来，放进带白边的贴纸预览。你可以确认识别结果，补上标题、备注和时间，再选一本手账保存。</p>
+      <p>拍照或从相册导入，KORJI 把主体从背景中抠出来，放进带白边的贴纸预览。你可以确认识别结果，核对名称和时间，再选一本手账保存。</p>
       <p>照片识别遇到问题时，可以重试，也可以直接保存为普通生活记录。原图仍可从详情回看。</p>
     </td>
     <td width="34%" align="center" valign="middle">
@@ -61,6 +69,7 @@
 
 | 文档 | 内容 |
 | --- | --- |
+| [产品案例](docs/product-case.md) | 用户任务、优先级、实现方案、异常分支和验收口径。 |
 | [设计理念](docs/design.md) | 贴纸、纸卡、翻页与分享是怎么设计的，以及这些选择解决了什么问题。 |
 | [功能需求](docs/requirements.md) | 15 个体验版模块、可观察的结果和质量要求，附历史方案与探索项。 |
 | [迭代与验证](docs/roadmap.md) | Android 和 iOS 的体验里程碑、跨平台验证进展及待复验场景。 |
